@@ -1,6 +1,9 @@
 ## Setting up a new tool for the end effector
 
 ### How to create a new tool in RobotStudio
+* Create a new tool in your fabtory_control.ghx file. Open the cluster in **Tool -> Tools** and create a new group with your geometry and the right ee_frame. Internalize the data of your geometry as permanent source.
+![image](https://user-images.githubusercontent.com/56023780/159029074-2997920b-d544-416e-a618-393636451434.png)
+* the panel returns the values of the set ee_frame of your end effector and its quaternions. Copy the content to set up Robot Studio
 ![image](https://user-images.githubusercontent.com/56023780/159028933-25c298df-797e-4194-aaa8-64f2f491b8f2.png)
 
 
