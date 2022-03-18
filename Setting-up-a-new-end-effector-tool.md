@@ -1,5 +1,3 @@
-## Setting up a new end effector tool
-
 ### How do I create the same end effector tool in RobotStudio and Grasshopper? 
 
 #### How do I create a tool in grasshopper?
