@@ -4,9 +4,9 @@
 
 ### How do I start my virtual simulation in RobotStudio?
 
-* To make your virtual simulation run select the **moveit_simulation_and_virtual_controller** and compose the **docker-comopose-yml** with a right-click up. 
+* To make your virtual simulation run select the **moveit_simulation_and_virtual_controller** and compose the **docker-comopose-yml** with a right-click **up**. 
 
-![image](https://user-images.githubusercontent.com/56023780/159043699-e52a8439-2463-4808-b9f1-b4f66ff3836e.png)
+![image](https://user-images.githubusercontent.com/56023780/159050178-53fc4ed4-6b6d-430a-afe2-2fc3fb6b0ca3.png)
 
 * With the running containers you can then access the graphic user interface.
 * Make sure that your robot model is loaded in your grasshopper file. If you are correctly connected to ROS your **ros_client** would be set as **True**
@@ -14,7 +14,10 @@
 
 ### How do I start my real simulation with the robot?
 
-* to connect to the real controller of the ABB robot compose the **moveit_simulation_and_real_controller -> docker-comopose-yml** with a right-click up. 
+* to connect to the real controller of the ABB robot compose the **moveit_simulation_and_real_controller -> docker-comopose-yml** with a right-click **up**. 
+
+![image](https://user-images.githubusercontent.com/56023780/159051030-30d0a8e2-a5bb-4869-a437-645ae0bde968.png)
+
 * plug in the ethernet cable to access the real controller
 * in RobotStudio connect with the real controller via **Controller -> Add Controller -> One Click Connect**. Now you will have another station being added to your Controller Tab, your real controller (6700-127534) and the virtual controller (v6700-127534)
 
@@ -22,4 +25,13 @@
 
 * Make sure you update your end effector tool in the real controller with the same one you have in your virtual controller
 
+![image](https://user-images.githubusercontent.com/56023780/159050504-ec97dce7-618d-407b-a63d-613506a8d842.png)
+
+
 ### How do I stop docker?
+
+* open your fabtory_fabrication_control folder in Visual Studio Code.
+* select the **moveit_simulation_and_virtual_controller** or the **moveit_simulation_and_real_controller** and compose the **docker-comopose-yml** with a right-click **down**. 
+
+![image](https://user-images.githubusercontent.com/56023780/159050406-3e841f4f-ae43-4ecf-820e-43f701b328de.png)
+
