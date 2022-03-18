@@ -1,14 +1,19 @@
 ## Setting up a new tool for the end effector
 
-### How do I create an end effector tool in RobotStudio? 
+### How do I create the same end effector tool in RobotStudio and Grasshopper? 
 
-* First create a new tool in your fabtory_control.ghx file in your rhino/grasshopper environment. Open the cluster in **Tool -> Tools** and create a new group with your geometry and the right ee_frame (end-effector frame). Internalize the data of your tool geometry as permanent source.
+#### How do I create a tool in grasshopper?
+
+* Create a new tool in your fabtory_control.ghx file within your rhino/grasshopper environment. Open the cluster in **Tool -> Tools** and copy one of the tool component groups. 
+* Set your tool as geometry in this new group and add the right ee_frame (end-effector frame). Internalize the data of your tool geometry as permanent source.
 ![image](https://user-images.githubusercontent.com/56023780/159029074-2997920b-d544-416e-a618-393636451434.png)
 
-* the panel returns the values of the set ee_frame of your tool and its quaternions. Copy the content to set up your tool in Robot Studio
+* the data panel returns the values of the set ee_frame of your tool and its quaternions. Copy the content to set up your tool in Robot Studio
 ![image](https://user-images.githubusercontent.com/56023780/159028933-25c298df-797e-4194-aaa8-64f2f491b8f2.png)
 
-* switch to **RAPID Module Tools** in **RobotStudio**. Expand **T_ROB1** in the program modules of your virtual controller and create a new tooldata for your tool in **E002_DataTask**. Copy the values of your ee_frame you copied in the grasshopper tool cluster.  
+#### How do I create the same ee_tool frame in RobotStudio?
+
+* switch to **RAPID Module Tools** in **RobotStudio**. Expand **T_ROB1** in the program modules of your virtual controller and create a new tooldata for your tool in **E002_DataTask**. Copy the values of your ee_frame you copied from the data panel in the grasshopper tool cluster.  
 ![image](https://user-images.githubusercontent.com/56023780/159031243-bbc1fb80-c51a-4f20-b7cc-b65ad3f91578.png)
 
 ### How do I vizualize an end effector tool in RobotStudio?
