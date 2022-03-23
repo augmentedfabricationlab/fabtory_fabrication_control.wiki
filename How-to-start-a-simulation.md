@@ -3,7 +3,7 @@
 * **docker -> ros-systems** already stores predefined **docker containers** which prevents you to build an own docker image.
 
 
-### How do I start my virtual simulation in RobotStudio?
+### How to start my virtual simulation in RobotStudio
 
 * To make your virtual simulation run select the **moveit_simulation_and_virtual_controller** and compose the **docker-comopose-yml** with a right-click **up**. 
 
@@ -15,7 +15,7 @@
 <img src="https://user-images.githubusercontent.com/56023780/159047112-7864e0e7-2296-4513-b73e-2f5716c0a076.png" width=80% height=80%>
 
 
-### How do I start my real simulation with the robot?
+### How to start my real simulation with the robot
 
 * to connect to the real controller of the ABB robot compose the **moveit_simulation_and_real_controller -> docker-comopose-yml** with a right-click **up**. 
 
@@ -34,7 +34,7 @@
 <img src="https://user-images.githubusercontent.com/56023780/159050504-ec97dce7-618d-407b-a63d-613506a8d842.png" width=100% height=100%>
 
 
-### How do I stop docker?
+### How to stop docker
 
 * open your fabtory_fabrication_control folder in Visual Studio Code.
 * select the **moveit_simulation_and_virtual_controller** or the **moveit_simulation_and_real_controller** and compose the **docker-comopose-yml** with a right-click **down**. 
