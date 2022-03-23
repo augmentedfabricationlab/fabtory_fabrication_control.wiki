@@ -29,7 +29,7 @@
 
 
 * Make sure you update your end effector tool in the real controller with the same one you have in your virtual controller
-* for further information also see section [How do I set up a new end effector tool](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-do-I-set-up-a-new-end-effector-tool)
+* for further information also see section [How do I set up a new end effector tool](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool)
 
 <img src="https://user-images.githubusercontent.com/56023780/159050504-ec97dce7-618d-407b-a63d-613506a8d842.png" width=100% height=100%>
 
