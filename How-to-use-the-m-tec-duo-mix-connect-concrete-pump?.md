@@ -1,7 +1,8 @@
 ### How to change the IP Address to access the pump
 
+**The following steps are for informative porposes of setting up the concrete pump for operation**
 * Plug-in the ethernet cable from the pump  
-* The given IP Address of the concrete pump is `10.129.4.73`
+* The inital given IP Address of the concrete pump is `10.129.4.73`
 * ping this IP in your cmd promt, but make sure you also changed your own IP address 
 
 ![image](https://user-images.githubusercontent.com/56023780/159755175-90525b3b-f3eb-4ba9-b5f8-97cc88809fdc.png)
