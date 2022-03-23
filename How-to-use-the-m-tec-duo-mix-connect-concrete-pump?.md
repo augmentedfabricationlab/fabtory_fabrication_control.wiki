@@ -18,7 +18,9 @@
 **** How to operate carefully with the concrete pump
 * make sure not to use the pump without any briefing from trained stuff
 * never use the pump alone
-* take the [afab user manual](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/files/8335159/220323.Quick.User.Manual.Concrete.Pump.pdf) as support for a quick step-by-step introduction for operating the machine
+* we developed the [afab User Manual Concrete Pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/files/8335159/220323.Quick.User.Manual.Concrete.Pump.pdf) for a quick step-by-step introduction to the concrete pump and serves as starting aid. 
+
+* **Caution: This manual does not protect against unauthorized action**
 
 
 
