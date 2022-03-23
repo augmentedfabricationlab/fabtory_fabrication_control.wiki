@@ -11,7 +11,7 @@
 
 ![image](https://user-images.githubusercontent.com/56023780/159755685-c818f60f-dce9-4c88-a1c8-4ada5f5592c9.png)
 
-* Using the user name `admin` and password `admin` allows you to change the current IP Address. Use your current static IP address you are using to control the ABB robot.
+* Using the user name `admin` and password `admin` allows you to change the current IP Address. The updated IP address of the pump is `192.168.125.10` Use your current static IP address `192.168.125.XX` to have the ABB robot and the pump in the same network.
 
 ![image](https://user-images.githubusercontent.com/56023780/159755872-4d55914f-3181-47f4-97bb-41ae50c628c0.png)
 
