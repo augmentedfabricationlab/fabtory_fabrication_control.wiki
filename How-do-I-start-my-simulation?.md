@@ -10,7 +10,7 @@
 
 * With the running containers you can then access the graphic user interface.
 * Make sure that your robot model is loaded in your grasshopper file. If you are correctly connected to ROS your **ros_client** would be set as **True**
-![image](https://user-images.githubusercontent.com/56023780/159047112-7864e0e7-2296-4513-b73e-2f5716c0a076.png)
+<img src="https://user-images.githubusercontent.com/56023780/159047112-7864e0e7-2296-4513-b73e-2f5716c0a076.png" width=80% height=80%>
 
 ### How do I start my real simulation with the robot?
 
