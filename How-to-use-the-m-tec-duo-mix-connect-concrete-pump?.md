@@ -1,4 +1,4 @@
-#### How to change the IP Address to access the pump
+### How to change the IP Address to access the pump
 
 * Plug-in the ethernet cable from the pump  
 * The given IP Address of the concrete pump is `10.129.4.73`
@@ -15,12 +15,14 @@
 
 ![image](https://user-images.githubusercontent.com/56023780/159755872-4d55914f-3181-47f4-97bb-41ae50c628c0.png)
 
-#### How to operate carefully with the concrete pump
+
+
+### How to operate carefully with the concrete pump
 * make sure not to use the pump without any briefing from trained stuff
 * never use the pump alone
 * we developed the [afab User Manual Concrete Pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/files/8335159/220323.Quick.User.Manual.Concrete.Pump.pdf) for a quick step-by-step introduction to the concrete pump and serves as starting aid. 
 
-####**Caution: This manual does not protect against unauthorized action**
+###Caution: This manual does not protect against unauthorized action
 
 
 
