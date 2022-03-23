@@ -1,6 +1,6 @@
-### How do I create the same end effector tool in RobotStudio and Grasshopper? 
+### How to create the same end effector tool in RobotStudio and Grasshopper
 
-#### How do I create a tool in grasshopper?
+#### How to create a tool in grasshopper
 
 * Create a new tool in your fabtory_control.ghx file within your rhino/grasshopper environment. Open the cluster in **Tool -> Tools** and copy one of the tool component groups. 
 * Set your tool as geometry in this new group and add the right ee_frame (end-effector frame). Internalize the data of your tool geometry as permanent source.
@@ -9,7 +9,7 @@
 * the data panel returns the values of the set ee_frame of your tool and its quaternions. Copy the content to set up your tool in Robot Studio
 ![image](https://user-images.githubusercontent.com/56023780/159028933-25c298df-797e-4194-aaa8-64f2f491b8f2.png)
 
-#### How do I create the same ee_tool frame in RobotStudio?
+#### How to create the same ee_tool frame in RobotStudio
 
 * switch to **RAPID Module Tools** in **RobotStudio**. Expand **T_ROB1** in the program modules of your virtual controller and create a new tooldata for your tool in **E002_DataTask**. Copy the values of your ee_frame you copied from the data panel in the grasshopper tool cluster.  
 ![image](https://user-images.githubusercontent.com/56023780/159031243-bbc1fb80-c51a-4f20-b7cc-b65ad3f91578.png)
