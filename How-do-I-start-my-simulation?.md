@@ -25,7 +25,7 @@
 * plug in the ethernet cable to access the real controller
 * in RobotStudio connect with the real controller via **Controller -> Add Controller -> One Click Connect**. Now you will have another station being added to your Controller Tab, your real controller (6700-127534) and the virtual controller (v6700-127534)
 
-<img src="https://user-images.githubusercontent.com/56023780/159747330-35603d3e-b076-4777-8cfb-3915a7332758.png" width=40% height=40%>
+<img src="https://user-images.githubusercontent.com/56023780/159747330-35603d3e-b076-4777-8cfb-3915a7332758.png" width=50% height=50%>
 
 
 * Make sure you update your end effector tool in the real controller with the same one you have in your virtual controller
