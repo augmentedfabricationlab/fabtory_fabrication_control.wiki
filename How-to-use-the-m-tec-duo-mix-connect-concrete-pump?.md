@@ -20,7 +20,7 @@
 
 ### How to operate carefully with the concrete pump
 #### Caution: The following steps do not protect against unauthorized action (neither the AFAB User Manual linked below)!
-* most important for you are two main things:
+important reminders for you for first operation:
 * make sure not to use the pump without any briefing from trained stuff
 * never use the pump alone by yourself
 
