@@ -1,0 +1,23 @@
+**** How to change the IP Address to access the pump
+
+* Plug-in the ethernet cable from the pump  
+* The given IP Address of the concrete pump is `10.129.4.73`
+* ping this IP in your cmd promt, but make sure you also changed your own IP address 
+
+![image](https://user-images.githubusercontent.com/56023780/159755175-90525b3b-f3eb-4ba9-b5f8-97cc88809fdc.png)
+ 
+* If this works, call the IP using your internet explorer
+* This guides you to following Berghof Network Configuration Mask
+![image](https://user-images.githubusercontent.com/56023780/159755685-c818f60f-dce9-4c88-a1c8-4ada5f5592c9.png)
+
+* Using the user name `admin` and password `admin` allows you to change the current IP Address. Use your current static IP address you are using to control the ABB robot.
+![image](https://user-images.githubusercontent.com/56023780/159755872-4d55914f-3181-47f4-97bb-41ae50c628c0.png)
+
+**** How to operate carefully with the concrete pump
+* make sure not to use the pump without any briefing from trained stuff
+* never use the pump alone
+* take the afab user manual as support for a quick step-by-step introduction for operating the machine
+
+
+
+
