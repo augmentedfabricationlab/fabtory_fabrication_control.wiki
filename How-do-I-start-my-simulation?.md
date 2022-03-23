@@ -6,7 +6,7 @@
 
 * To make your virtual simulation run select the **moveit_simulation_and_virtual_controller** and compose the **docker-comopose-yml** with a right-click **up**. 
 
-<img src="https://user-images.githubusercontent.com/56023780/159050178-53fc4ed4-6b6d-430a-afe2-2fc3fb6b0ca3.png" width=100% height=100%>
+<img src="https://user-images.githubusercontent.com/56023780/159050178-53fc4ed4-6b6d-430a-afe2-2fc3fb6b0ca3.png" width=80% height=80%>
 
 * With the running containers you can then access the graphic user interface.
 * Make sure that your robot model is loaded in your grasshopper file. If you are correctly connected to ROS your **ros_client** would be set as **True**
