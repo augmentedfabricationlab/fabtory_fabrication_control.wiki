@@ -71,7 +71,7 @@
 
 <img src="https://user-images.githubusercontent.com/56023780/159050406-3e841f4f-ae43-4ecf-820e-43f701b328de.png" width=80% height=80%>
 
-### How to troubleshoot failing connectivity to the real controller
+### How to troubleshoot failing connectivity to the virtual / real controller
 
 * You can send the same text file to test if your connection to the real controller works. Please check the section above. [Run the text test file](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#run-the-test-text-file-in-robotstudio)
 
