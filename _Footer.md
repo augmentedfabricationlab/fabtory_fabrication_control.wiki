@@ -10,7 +10,7 @@
 
 > [How to start my real simulation with the ABB robot](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-start-my-real-simulation-with-the-robot)
 
-> [How to troubleshoot failing connectivity to the real controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-troubleshoot-failing-connectivity-to-the-real-controller)
+> [How to troubleshoot a failing connectivity to the real controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-troubleshoot-failing-connectivity-to-the-real-controller)
 
 ### Troubleshoot Concrete Pump
 
