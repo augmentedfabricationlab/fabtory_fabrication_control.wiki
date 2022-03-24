@@ -14,6 +14,33 @@
 * Make sure that your robot model is loaded in your grasshopper file. If you are correctly connected to ROS your **ros_client** would be set as **True**
 <img src="https://user-images.githubusercontent.com/56023780/159047112-7864e0e7-2296-4513-b73e-2f5716c0a076.png" width=80% height=80%>
 
+* in RobotStudio load your FlexPendant and start the simulation:
+
+<img src="https://user-images.githubusercontent.com/56023780/159919414-0fd4b159-7ee8-4f60-aac9-e5ef9f465b59.png" width=80% height=80%> 
+<img src="https://user-images.githubusercontent.com/56023780/159919754-282846a3-6e38-4805-95c0-c7105b5571b5.png" width=80% height=80%> 
+
+
+#### Run the Test Text File in RobotStudio
+
+* in Visual Studio Code you find the `welcome_fabtory.py` via `fabtory_fabrication_control > tests > welcome_fabtory.py`
+
+<img src="https://user-images.githubusercontent.com/56023780/159919993-a9df9637-1c70-47ef-b4a6-58d7d2e3ba11.png" width=80% height=80%> 
+
+* Run the Code. Your Virtual Controller is sending
+`T_ROB1 -> RRC Main
+T_CTRL -> RRC Main
+T_RX -> RRC Main
+T_TX -> RRC Main`
+
+`T_CTRL ->  RRC Connected`
+
+ `T_ROB1 -> Welcome TUM to RRC ;)`
+
+* Message Output in RobotStudio looks as following:
+
+![image](https://user-images.githubusercontent.com/56023780/159920639-e25c8255-53d6-4d35-82c9-9dd9412419a2.png)
+
+
 
 ### How to start my real simulation with the robot
 
@@ -41,3 +68,6 @@
 
 <img src="https://user-images.githubusercontent.com/56023780/159050406-3e841f4f-ae43-4ecf-820e-43f701b328de.png" width=80% height=80%>
 
+### How to troubleshoot failing connectivity to the real controller
+
+* 
