@@ -1,6 +1,8 @@
 ### Troubleshoot Grasshopper / RobotStudio
 
 * [How to set up a new end effector tool](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool)
+1. [How to create the same end effector tool in RobotStudio and Grasshopper](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool#how-to-create-the-same-end-effector-tool-in-robotstudio-and-grasshopper)
+2. [How do I vizualize an end effector tool in RobotStudio](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool#how-do-i-vizualize-an-end-effector-tool-in-robotstudio)
 
 * [How to start a simulation](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation)
 
