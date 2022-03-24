@@ -73,4 +73,12 @@
 
 ### How to troubleshoot failing connectivity to the real controller
 
-* 
+* You can send the same text file to test if your connection to the real controller works. Please check the section above. [Run the text test file](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#run-the-test-text-file-in-robotstudio)
+
+* If your physical teach pendant doesn't give you any feedback on the sent code attach a shell to the correct docker container in VSC to show your communication with ROS-Bridge
+
+<img src="https://user-images.githubusercontent.com/56023780/159923254-6b02833c-a333-4ecd-93d0-2fd54e42e22a.png" width=80% height=80%>
+
+`root@833ac27874c7:~/catkin_ws/src# cd ..`
+`root@833ac27874c7:~/catkin_ws# source devel/setup.bash`
+`root@833ac27874c7:~/catkin_ws# rostopic list`
