@@ -79,6 +79,8 @@
 
 <img src="https://user-images.githubusercontent.com/56023780/159923254-6b02833c-a333-4ecd-93d0-2fd54e42e22a.png" width=80% height=80%>
 
-`root@833ac27874c7:~/catkin_ws/src# cd ..`
-`root@833ac27874c7:~/catkin_ws# source devel/setup.bash`
+`root@833ac27874c7:~/catkin_ws/src# cd ..,
+
+`root@833ac27874c7:~/catkin_ws# source devel/setup.bash,
+
 `root@833ac27874c7:~/catkin_ws# rostopic list`
