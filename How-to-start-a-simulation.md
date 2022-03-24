@@ -16,7 +16,7 @@
 
 * in RobotStudio load your FlexPendant and start the simulation:
 
-<img src="https://user-images.githubusercontent.com/56023780/159921427-300a8665-7572-4cc8-9f24-bebc9e5eda84.png" width=60% height=60%>, <img src="!https://user-images.githubusercontent.com/56023780/159921520-12651c31-b334-4c9e-826c-d776b9d72275.png" width=60% height=60%> 
+<img src="https://user-images.githubusercontent.com/56023780/159921427-300a8665-7572-4cc8-9f24-bebc9e5eda84.png" width=60% height=60%>, <img src="https://user-images.githubusercontent.com/56023780/159921520-12651c31-b334-4c9e-826c-d776b9d72275.png" width=60% height=60%> 
 
 
 #### Run the Test Text File in RobotStudio
