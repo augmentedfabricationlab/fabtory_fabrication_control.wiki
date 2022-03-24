@@ -6,7 +6,9 @@
 > [How do I vizualize an end effector tool in RobotStudio](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool#how-do-i-vizualize-an-end-effector-tool-in-robotstudio)
 
 #### [How to start a simulation](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation)
+> [How to start my virtual simulation in RobotStudio](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-start-my-virtual-simulation-in-robotstudio)
 
+> [How to start my real simulation with the robot](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-start-my-real-simulation-with-the-robot)
 
 ### Troubleshoot Concrete Pump
 
