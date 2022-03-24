@@ -87,6 +87,6 @@
 
 * example: check if you are connected to the ROS Client, select `rostopic echo /connected clients` from the rostopic list. This should give you the same IP you have in your grasshopper file for your ROS Client: `172.28.0.1`
 
-<img src="https://user-images.githubusercontent.com/56023780/159941543-fac6e6fa-fbaf-440a-a8c0-112d340ec5cc.png" width=80% height=80%>
+<img src="https://user-images.githubusercontent.com/56023780/159941543-fac6e6fa-fbaf-440a-a8c0-112d340ec5cc.png" width=60% height=60%>
 
 
