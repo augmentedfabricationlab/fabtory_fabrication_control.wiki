@@ -24,13 +24,17 @@
 
 * in Visual Studio Code you find the `welcome_fabtory.py` via `fabtory_fabrication_control > tests > welcome_fabtory.py`
 
-<img src="https://user-images.githubusercontent.com/56023780/159919993-a9df9637-1c70-47ef-b4a6-58d7d2e3ba11.png" width=80% height=80%> 
+<img src="https://user-images.githubusercontent.com/56023780/159919993-a9df9637-1c70-47ef-b4a6-58d7d2e3ba11.png" width=40% height=40%> 
 
 * Run the Code. Your Virtual Controller is sending
-`T_ROB1 -> RRC Main
-T_CTRL -> RRC Main
-T_RX -> RRC Main
-T_TX -> RRC Main`
+
+`T_ROB1 -> RRC Main`
+
+`T_CTRL -> RRC Main`
+
+`T_RX -> RRC Main`
+
+`T_TX -> RRC Main`
 
 `T_CTRL ->  RRC Connected`
 
@@ -38,7 +42,7 @@ T_TX -> RRC Main`
 
 * Message Output in RobotStudio looks as following:
 
-![image](https://user-images.githubusercontent.com/56023780/159920639-e25c8255-53d6-4d35-82c9-9dd9412419a2.png)
+<img src="https://user-images.githubusercontent.com/56023780/159920639-e25c8255-53d6-4d35-82c9-9dd9412419a2.png" width=100% height=100%>
 
 
 
