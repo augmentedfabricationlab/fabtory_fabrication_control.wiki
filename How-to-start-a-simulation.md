@@ -85,8 +85,8 @@
 
 `root@833ac27874c7:~/catkin_ws# rostopic list`
 
-* example: check if you are connected to the ROS Client, select `rostopic echo /connected clients` from the rostopic list. This should give you the same IP you have in your grasshopper file for your ROS Client: `172.28.0.1`
+* example: check if you are connected to the ROS Client, select `rostopic echo /connected clients` from the rostopic list. This should give you the same IP back which you use for your ROS Client in your grasshopper file: `172.28.0.1`
 
-<img src="https://user-images.githubusercontent.com/56023780/159941543-fac6e6fa-fbaf-440a-a8c0-112d340ec5cc.png" width=60% height=60%>
+<img src="https://user-images.githubusercontent.com/56023780/159941543-fac6e6fa-fbaf-440a-a8c0-112d340ec5cc.png" width=50% height=50%>
 
 
