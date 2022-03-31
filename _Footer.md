@@ -1,11 +1,13 @@
 ### Troubleshoot Grasshopper / RobotStudio
 
 #### [How to set up a new end effector tool](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool)
+
 > [How to create the same end effector tool in RobotStudio and Grasshopper](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool#how-to-create-the-same-end-effector-tool-in-robotstudio-and-grasshopper)
 
 > [How do I vizualize an end effector tool in RobotStudio](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-a-new-end-effector-tool#how-do-i-vizualize-an-end-effector-tool-in-robotstudio)
 
 #### [How to start a simulation](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation)
+
 > [How to start my virtual simulation in RobotStudio](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-start-my-virtual-simulation-in-robotstudio)
 
 > [How to start my real simulation with the ABB robot](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-start-my-real-simulation-with-the-robot)
@@ -20,7 +22,7 @@
 
 ### Troubleshoot Extruder Controller
 
-####[How to set up or do changes to the extruder controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller)
+#### [How to set up or do changes to the extruder controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller)
 
 > [Requirements](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#requirements)
 
