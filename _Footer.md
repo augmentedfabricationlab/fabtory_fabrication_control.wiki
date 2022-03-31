@@ -12,6 +12,16 @@
 
 > [How to troubleshoot a failing connectivity to the real controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-start-a-simulation#how-to-troubleshoot-failing-connectivity-to-the-real-controller)
 
+
 ### Troubleshoot Concrete Pump
 
 #### [How to set up the m_tec duo mix connect concrete pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-the-m_tec-duo-mix-connect-concrete-pump)
+
+
+### Troubleshoot Extruder Controller
+
+####[How to set up or do changes to the extruder controller](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller)
+
+> [Requirements](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#requirements)
+
+> [Procedure](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#procedure)
