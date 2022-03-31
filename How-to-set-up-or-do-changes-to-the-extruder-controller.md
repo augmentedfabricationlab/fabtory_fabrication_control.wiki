@@ -1,6 +1,10 @@
+#### Requirements
+
 * download [Arduino IDE](https://docs.arduino.cc/software/ide-v2)
 
 * pull the [extruder_control repository](https://github.com/augmentedfabricationlab/extruder_control)
+
+#### Procedure
 
 * import the .ino files stored in the source folder 
 
