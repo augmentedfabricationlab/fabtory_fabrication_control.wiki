@@ -19,7 +19,7 @@
 
 #### [How to set up the m_tec duo mix connect concrete pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-the-m_tec-duo-mix-connect-concrete-pump)
 
-> [How to change the IP Adress of ping the concrete pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-the-m_tec-duo-mix-connect-concrete-pump#how-to-change-the-ip-address-to-access-the-pump)
+> [How to change the IP Adress to ping the concrete pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-the-m_tec-duo-mix-connect-concrete-pump#how-to-change-the-ip-address-to-access-the-pump)
 
 > [How to operate with the concrete pump](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-the-m_tec-duo-mix-connect-concrete-pump#how-to-operate-carefully-with-the-concrete-pump)
 
