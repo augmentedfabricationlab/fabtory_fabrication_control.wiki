@@ -48,9 +48,14 @@
 
 * Change the IP addresses in your `extruderclient.py
 
+* Make sure the pins are plugged in correctly. 
+
+![image](https://user-images.githubusercontent.com/56023780/161760205-fcfaec62-61b6-4fb2-b15b-193e274bffb9.png)
+
 * Recompute your grasshopper file and run the script.
 
 ![image](https://user-images.githubusercontent.com/56023780/161758001-a9cfc63d-7182-4bf4-8983-244a3c71ec35.png)
+
 
 **Have fun extruding!**
 
