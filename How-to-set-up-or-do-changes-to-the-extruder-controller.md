@@ -28,11 +28,11 @@
 
 ![image](https://user-images.githubusercontent.com/56023780/161753415-5350d454-a831-47eb-8ae3-c74f374e93de.png)
 
-* To test if the concrete extruder rotates, change your settings in your <Drive Profile> to Binary. Select one of the modes and hit <Start>
+* To test if the concrete extruder rotates, change your settings in your `Drive Profile' to Binary. Select one of the modes and hit 'Start'
 
 ![image](https://user-images.githubusercontent.com/56023780/161754002-0ea0cf05-5e64-4dde-943a-e68410c6769f.png)
 
-* To send commands via the arduino, change your <Drive Profile> to <Step / Direction>
+* To send commands via the arduino, change your 'Drive Profile' to 'Step / Direction'
 
-* Note! To change your motor settings you have to **disable ** your <Digital Input DI 7>, to test your drive profile **enable** your <Digital Input DI 7>.
+* Note! To change your motor settings you have to **disable** your 'Digital Input DI 7', to test your drive profile **enable** your 'Digital Input DI 7'.
 
