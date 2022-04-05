@@ -4,7 +4,7 @@
 
 * Pull the [extruder_control repository](https://github.com/augmentedfabricationlab/extruder_control)
 
-#### Procedure in arduino
+#### Setup for the Arduino
 
 * Import the .ino files stored in the source folder 
 
@@ -18,11 +18,13 @@
 
 * Save the file and compile! 
 
-#### Settings for the Igus Dryve D1
+#### Setup for the Igus Dryve D1
 
-* the Igus Dryve displays its own IP address as soon as you turn it on or you plug in an ethernet cable which is connected to your laptop
+* The Igus Dryve displays its own IP address as soon as you turn it on or you plug in an ethernet cable which is connected to your laptop
 
 * Open the GUI with the IP adress in your browser and make sure that your own IP address match with that one from the Dryve.
+
+* In `Communication` you can change the IP adress of the Dryve if you need to. This may happen if you want to have everything working within the same network. Since the ABB Robot has the IP `192.187.125.1` we stay in `192.187.125.xx`. Don't forget to restart the Dryve afterwards to refresh your settings.
 
 * Select the right motor ID and motor type in the <Motor> settings. You find this on your stepper motor which is connected to the Dryve.
 
@@ -36,13 +38,19 @@
 
 * **Note!** To change your motor settings you have to **disable** your `Digital Input DI 7`, to run any of your drive profiles **enable** your `Digital Input DI 7`.
 
-#### Extruder Control
+#### Setup for the Extruder Control
 
-* Open your extruder_control.ghx file in your extruder_control repository
+* Open your `extruder_control.ghx` file in your extruder_control repository
 
 * Change your IP address to the same you use in your Arduino `extruder_control.ino`. 
 
 ![image](https://user-images.githubusercontent.com/56023780/161756417-c25a29c3-554c-4ba4-ba4b-7141fd809ec6.png)
+
+* Change the IP addresses in your `extruderclient.py
+
+* Recompute your grasshopper file and run the script.
+
+**Have fun extruding!**
 
 
 
