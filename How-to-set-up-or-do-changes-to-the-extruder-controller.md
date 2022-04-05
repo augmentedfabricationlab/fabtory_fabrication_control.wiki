@@ -42,13 +42,15 @@
 
 * Open your `extruder_control.ghx` file in your extruder_control repository
 
-* Change your IP address to the same you use in your Arduino `extruder_control.ino`. 
+* Change your IP address to the same you use in your Arduino `extruder_control.ino` and `ping`. 
 
 ![image](https://user-images.githubusercontent.com/56023780/161756417-c25a29c3-554c-4ba4-ba4b-7141fd809ec6.png)
 
 * Change the IP addresses in your `extruderclient.py
 
 * Recompute your grasshopper file and run the script.
+
+![image](https://user-images.githubusercontent.com/56023780/161758001-a9cfc63d-7182-4bf4-8983-244a3c71ec35.png)
 
 **Have fun extruding!**
 
