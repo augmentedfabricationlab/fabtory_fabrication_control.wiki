@@ -34,5 +34,15 @@
 
 * To send commands via the arduino, change your `Drive Profile` to `Step / Direction`
 
-* Note! To change your motor settings you have to **disable** your `Digital Input DI 7`, to test your drive profile **enable** your `Digital Input DI 7`.
+* **Note!** To change your motor settings you have to **disable** your `Digital Input DI 7`, to run any of your drive profiles **enable** your `Digital Input DI 7`.
+
+#### Extruder Control
+
+* Open your extruder_control.ghx file in your extruder_control repository
+
+* Change your IP address to the same you use in your Arduino `extruder_control.ino`. 
+
+![image](https://user-images.githubusercontent.com/56023780/161756417-c25a29c3-554c-4ba4-ba4b-7141fd809ec6.png)
+
+
 
