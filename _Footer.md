@@ -29,4 +29,9 @@
 
 > [Requirements](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#requirements)
 
-> [Procedure](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#procedure)
+> [Setup for the Arduino](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#setup-for-the-arduino)
+
+> [Setup for the Igus Dryve D1](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#setup-for-the-igus-dryve-d1)
+
+> [Setup for the Extruder Control](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#setup-for-the-extruder-control)
+
