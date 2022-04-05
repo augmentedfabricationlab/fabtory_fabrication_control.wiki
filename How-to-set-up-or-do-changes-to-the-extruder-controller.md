@@ -1,17 +1,38 @@
 #### Requirements
 
-* download [Arduino IDE](https://docs.arduino.cc/software/ide-v2)
+* Download [Arduino IDE](https://docs.arduino.cc/software/ide-v2)
 
-* pull the [extruder_control repository](https://github.com/augmentedfabricationlab/extruder_control)
+* Pull the [extruder_control repository](https://github.com/augmentedfabricationlab/extruder_control)
 
-#### Procedure
+#### Procedure in arduino
 
-* import the .ino files stored in the source folder 
+* Import the .ino files stored in the source folder 
 
-* load the missing libraries from `Tools -> Manage Libraries`, they are named `#include <xyz.h>` in your main tab
+* Load the missing libraries from `Tools -> Manage Libraries`, they are named `#include <xyz.h>` in your main tab
+
+* Change the IP settings if necessary
 
 ![image](https://user-images.githubusercontent.com/56023780/161026646-853fa853-56c4-41f5-90a8-4959f2910866.png)
 
-* in Tools you also select the right Arduino Board, in this current state we use Arduino Mega 2560. Select the right Processor and the port when you are connected to your Arduino Board.
+* In Tools you also select the right Arduino Board, in this current state we use Arduino Mega 2560. Select the right Processor and the port when you are connected to your Arduino Board.
 
 * Save the file and compile! 
+
+#### Settings for the Igus Dryve D1
+
+* the Igus Dryve displays its own IP address as soon as you turn it on or you plug in an ethernet cable which is connected to your laptop
+
+* Open the GUI with the IP adress in your browser and make sure that your own IP address match with that one from the Dryve.
+
+* Select the right motor ID and motor type in the <Motor> settings. You find this on your stepper motor which is connected to the Dryve.
+
+![image](https://user-images.githubusercontent.com/56023780/161753415-5350d454-a831-47eb-8ae3-c74f374e93de.png)
+
+* To test if the concrete extruder rotates, change your settings in your <Drive Profile> to Binary. Select one of the modes and hit <Start>
+
+![image](https://user-images.githubusercontent.com/56023780/161754002-0ea0cf05-5e64-4dde-943a-e68410c6769f.png)
+
+* To send commands via the arduino, change your <Drive Profile> to <Step / Direction>
+
+* Note! To change your motor settings you have to **disable ** your <Digital Input DI 7>, to test your drive profile **enable** your <Digital Input DI 7>.
+
