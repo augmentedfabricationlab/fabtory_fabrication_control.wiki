@@ -16,9 +16,19 @@
 
 ![image](https://user-images.githubusercontent.com/56023780/159755872-4d55914f-3181-47f4-97bb-41ae50c628c0.png)
 
+### How to access the M-Tec UPC-UA Tool
+
+* activate the following packages in your windows features:
+
+![image](https://user-images.githubusercontent.com/56023780/161808590-539b54ae-43be-41c2-9596-cee47e867f57.png)
+
+* Add the ports: `netsh http add urlacl http://+:5050/ sddl=D:(A;;GX;;;S-1-1-0)`
+
+* remove the ports: `netsh http delete urlacl http://+:5050/`
 
 
-### How to operate carefully with the concrete pump
+
+### How to operate with the concrete pump
 #### Caution: The following steps do not protect against unauthorized action (neither the AFAB User Manual linked below)!
 important reminders for you for first operation:
 * make sure not to use the pump without any briefing from trained stuff
