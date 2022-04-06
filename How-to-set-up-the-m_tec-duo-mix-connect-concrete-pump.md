@@ -24,8 +24,19 @@
 
 * Add the ports: `netsh http add urlacl http://+:5050/ sddl=D:(A;;GX;;;S-1-1-0)`
 
-* remove the ports: `netsh http delete urlacl http://+:5050/`
+* Remove the ports: `netsh http delete urlacl http://+:5050/`
 
+* In the upc-ua server configuration provided by m-tec use `4840`for the port and the IP address for the pump and connect
+
+![image](https://user-images.githubusercontent.com/56023780/161967241-90991307-a59a-4088-9017-93812e67caf3.png)
+
+* With the localhost `http://localhost:54321/` you reach the GUI provided by m-tec
+
+* Set your concrete pump now to remote control and press the green start button (this should give you a white light)
+
+* Press the button for "Pump motor forward" and "Mixer motor" till they light up green
+
+![image](https://user-images.githubusercontent.com/56023780/161968339-3fa24aa3-7189-4b92-95be-97d32ba372ac.jpg)
 
 
 ### How to operate with the concrete pump
