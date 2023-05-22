@@ -35,3 +35,6 @@
 
 > [Setup for the Extruder Control](https://github.com/augmentedfabricationlab/fabtory_fabrication_control/wiki/How-to-set-up-or-do-changes-to-the-extruder-controller#setup-for-the-extruder-control)
 
+## Credits
+
+This WiKi was created by Julia Fleckenstein <julia.fleckenstein@tum.de> `@JuliaFleckenstein <https://github.com/JuliaFleckenstein>`_ at `@augmentedfabricationlab <https://github.com/augmentedfabricationlab>`_
