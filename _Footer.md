@@ -37,4 +37,4 @@
 
 ## Credits
 
-This WiKi was created by Julia Fleckenstein <julia.fleckenstein@tum.de> `@JuliaFleckenstein <https://github.com/JuliaFleckenstein>`_ at `@augmentedfabricationlab <https://github.com/augmentedfabricationlab>`_
+This WiKi was created by [Julia Fleckenstein](julia.fleckenstein@tum.de) [@JuliaFleckenstein](https://github.com/JuliaFleckenstein) at [@augmentedfabricationlab](https://github.com/augmentedfabricationlab)
